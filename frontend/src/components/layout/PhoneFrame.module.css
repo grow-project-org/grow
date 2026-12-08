@@ -34,6 +34,16 @@
   letter-spacing: 0.12em;
 }
 
+/* App bar under the status bar; a dedicated row so its content never covers a page. */
+.toolbar {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: 36px;
+  padding: 0 20px 6px;
+}
+
 .scroll {
   flex: 1;
   overflow-y: auto;
