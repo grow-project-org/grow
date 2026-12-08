@@ -9,11 +9,11 @@ import { AccountBadge } from '../auth/AccountBadge';
 export const AppShell = () => (
   <PhoneFrame
     footer={<BottomNav />}
+    toolbar={<AccountBadge />}
     overlay={
       <>
         <Toast />
         <ServerStatusPopup />
-        <AccountBadge />
       </>
     }
   >
